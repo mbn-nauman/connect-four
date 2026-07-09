@@ -1,0 +1,201 @@
+# PYTHON LISTS UI
+
+Enter the number of rows you need for your board. It cannot be less than 4: 6
+Enter the number of columns you need for your board. It cannot be less than 4: 7
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+Player 1, in which column do you want to place your token: 1
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 _ _ _ _ _ _
+Player 2, in which column do you want to place your token: 2
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 2 _ _ _ _ _
+Player 1, in which column do you want to place your token: 3
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 2 1 _ _ _ _
+Player 2, in which column do you want to place your token: 4
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 2 1 2 _ _ _
+Player 1, in which column do you want to place your token: 5
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 2 1 2 1 _ _
+Player 2, in which column do you want to place your token: 6
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 2 1 2 1 2 _
+Player 1, in which column do you want to place your token: 1
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 _ _ _ _ _ _
+1 2 1 2 1 2 _
+Player 2, in which column do you want to place your token: 4
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 _ _ 2 _ _ _
+1 2 1 2 1 2 _
+Player 1, in which column do you want to place your token: 2
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 1 _ 2 _ _ _
+1 2 1 2 1 2 _
+Player 2, in which column do you want to place your token: 3
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 1 2 2 _ _ _
+1 2 1 2 1 2 _
+Player 1, in which column do you want to place your token: 3
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ 1 _ _ _ _
+1 1 2 2 _ _ _
+1 2 1 2 1 2 _
+Player 2, in which column do you want to place your token: 9
+Invalid column, try again
+Player 2, in which column do you want to place your token: f
+Invalid input. 
+Player 2, in which column do you want to place your token: -2
+Invalid input. 
+Player 2, in which column do you want to place your token: 0.5
+Invalid input. 
+Player 2, in which column do you want to place your token: 2
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ 2 1 _ _ _ _
+1 1 2 2 _ _ _
+1 2 1 2 1 2 _
+Player 1, in which column do you want to place your token: 1
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+1 2 1 _ _ _ _
+1 1 2 2 _ _ _
+1 2 1 2 1 2 _
+Player 2, in which column do you want to place your token: 1
+_ _ _ _ _ _ _
+_ _ _ _ _ _ _
+2 _ _ _ _ _ _
+1 2 1 _ _ _ _
+1 1 2 2 _ _ _
+1 2 1 2 1 2 _
+Player 2 won the game!
+
+
+# PANDAS UI
+
+   _  _  _  _  _  _  _
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+Player 1 , what column would you like to drop in?
+1
+   _  _  _  _  _  _  _
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  1  0  0  0  0  0  0
+Player 2 , what column would you like to drop in?
+4
+   _  _  _  _  _  _  _
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  1  0  0  2  0  0  0
+Player 1 , what column would you like to drop in?
+2
+   _  _  _  _  _  _  _
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  1  1  0  2  0  0  0
+Player 2 , what column would you like to drop in?
+6
+   _  _  _  _  _  _  _
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  1  1  0  2  0  2  0
+Player 1 , what column would you like to drop in?
+2
+   _  _  _  _  _  _  _
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  1  0  0  0  0  0
+|  1  1  0  2  0  2  0
+Player 2 , what column would you like to drop in?
+5
+   _  _  _  _  _  _  _
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  1  0  0  0  0  0
+|  1  1  0  2  2  2  0
+Player 1 , what column would you like to drop in?
+3
+   _  _  _  _  _  _  _
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  1  0  0  0  0  0
+|  1  1  1  2  2  2  0
+Player 2 , what column would you like to drop in?
+7
+   _  _  _  _  _  _  _
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  0  0  0  0  0  0
+|  0  1  0  0  0  0  0
+|  1  1  1  2  2  2  2
+Player 2 Has Won
